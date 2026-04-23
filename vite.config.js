@@ -8,4 +8,6 @@ export default defineConfig({
     port: 5173       // Default Vite port
   },
   plugins: [react()],
+  // Set base to your repository name: '/<REPO>/'
+  base: '/doom-scrolling/', 
 })
